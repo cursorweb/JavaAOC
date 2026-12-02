@@ -7,7 +7,7 @@ use std::{
     process,
 };
 
-const YEAR: i32 = 2025;
+const YEAR: i32 = 2026;
 
 struct Puzzle {
     day: i32,
