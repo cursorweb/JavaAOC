@@ -1,5 +1,5 @@
 use aoc::aoc2025 as code;
 
 fn main() {
-    code::day7::run();
+    code::day8::run();
 }

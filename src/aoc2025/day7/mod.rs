@@ -50,20 +50,6 @@ pub fn run() {
             }
         }
 
-        // println!("{next_dup:?}");
-        // for i in 0..next_dup.len() {
-        //     if next_dup[i] != 0 {
-        //         assert!(!row.contains(&i));
-        //         print!("({})", next_dup[i]);
-        //     } else if row.contains(&i) {
-        //         print!("^");
-        //     } else {
-        //         print!(".");
-        //     }
-        // }
-        // println!();
-        // input!();
-
         beams = next;
         beams_dup = next_dup;
     }
