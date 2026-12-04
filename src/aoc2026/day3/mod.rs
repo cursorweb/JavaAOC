@@ -8,6 +8,8 @@ pub fn run() {
     let mut part1 = 0;
     let height = points.len();
 
+    // idea: same axis a----b
+    // and then find c calculated based on width
     for (y, row) in points.iter().enumerate() {
         for x1 in 0..row.len() {
             for x2 in x1 + 1..row.len() {
@@ -75,14 +77,14 @@ pub fn run() {
                 }
             }
             /*
-            +---a-+
+            +---A-+
             |.....|
-            b.....|
+            B.....|
             |.....|
-            |.....c
+            |.....C
             |.....|
-            +-d---+
-            this can be reduced to above ^ (b a <=> c a)
+            +-D---+
+            this can be reduced to above ^ (B A <=> c a)
             */
         }
     }
